@@ -1,0 +1,177 @@
+[
+    // ============================================================
+    // 🗂️ CTRL+O CHORDS — Smart toggle actions
+    // ============================================================
+    // 📁 Explorer (Ctrl+O E) — toggle sidebar
+    {
+        "key": "ctrl+o e",
+        "command": "workbench.view.explorer"
+    },
+    {
+        "key": "ctrl+o e",
+        "command": "workbench.action.closeSidebar",
+        "when": "activeViewlet == 'workbench.view.explorer'"
+    },
+    // 🧩 Extensions (Ctrl+O X) — toggle sidebar
+    {
+        "key": "ctrl+o x",
+        "command": "workbench.view.extensions"
+    },
+    {
+        "key": "ctrl+o x",
+        "command": "workbench.action.closeSidebar",
+        "when": "activeViewlet == 'workbench.view.extensions'"
+    },
+    // 📰 Markdown / HTML Preview Toggle (Ctrl+O P)
+    {
+        "key": "ctrl+o p",
+        "command": "markdown.showPreview"
+    },
+    {
+        "key": "ctrl+o p",
+        "command": "workbench.action.closeActiveEditor",
+        "when": "activeEditor == 'markdown.preview' || activeEditor == 'htmlPreview'"
+    },
+    // ============================================================
+    // 🖥️ TERMINAL + EDITOR NAVIGATION
+    // ============================================================
+    // 🔀 Toggle terminal
+    {
+        "key": "ctrl+`",
+        "command": "workbench.action.terminal.toggleTerminal"
+    },
+    // ↩️ Jump to previously active editor
+    {
+        "key": "ctrl+\\",
+        "command": "workbench.action.openPreviousEditor"
+    },
+    // ============================================================
+    // 📂 SMART NEW FILE / FOLDER
+    // ============================================================
+    // 📝 Smart new file (Ctrl+N)
+    {
+        "key": "ctrl+n",
+        "command": "workbench.view.explorer",
+        "when": "!explorerViewletVisible"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "explorer.newFile",
+        "when": "explorerViewletVisible"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "-workbench.action.files.newUntitledFile"
+    },
+    // 📁 Smart new folder (Ctrl+Shift+N)
+    {
+        "key": "ctrl+shift+n",
+        "command": "workbench.view.explorer",
+        "when": "!explorerViewletVisible"
+    },
+    {
+        "key": "ctrl+shift+n",
+        "command": "explorer.newFolder",
+        "when": "explorerViewletVisible"
+    },
+    // ============================================================
+    // 🔎 EXPLORER FOCUS + TOGGLES
+    // ============================================================
+    // 👁️ Toggle sidebar/explorer open/closed WITHOUT stealing focus (Ctrl+[)
+    {
+        "key": "ctrl+[",
+        "command": "workbench.action.toggleSidebarVisibility"
+    },
+    // ↔️ Switch focus between editor and explorer WHEN open (Ctrl+])
+    {
+        "key": "ctrl+]",
+        "command": "workbench.files.action.focusFilesExplorer",
+        "when": "explorerViewletVisible"
+    },
+    {
+        "key": "ctrl+]",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "explorerViewletVisible && filesExplorerFocus"
+    },
+    // 🚫 Prevent unintended indent when Explorer is NOT visible
+    {
+        "key": "ctrl+]",
+        "command": "-editor.action.indentLines"
+    },
+    // ============================================================
+    // 🌐 REMOTE REPO QUICK ACCESS
+    // ============================================================
+    // 🔗 Open current repo in browser (Ctrl+Alt+G)
+    {
+        "key": "ctrl+alt+g",
+        "command": "git.openRepositoryInGithub"
+    },
+    // ============================================================
+    // 📄 GENERAL EDITOR NAVIGATION
+    // ============================================================
+    // ▶️ Next editor
+    {
+        "key": "ctrl+tab",
+        "command": "workbench.action.nextEditor"
+    },
+    // ◀️ Previous editor
+    {
+        "key": "ctrl+shift+tab",
+        "command": "workbench.action.previousEditor"
+    },
+    // ❌ Close active editor
+    {
+        "key": "ctrl+m",
+        "command": "workbench.action.closeActiveEditor"
+    },
+    // ============================================================
+    // ✂️ EDITING UTILITIES
+    // ============================================================
+    // ✂️ Cut whole line if nothing selected (Ctrl+X)
+    {
+        "key": "ctrl+x",
+        "command": "editor.action.clipboardCutAction"
+    },
+    // 📋 Copy whole line if nothing selected (Ctrl+C)
+    {
+        "key": "ctrl+c",
+        "command": "editor.action.clipboardCopyAction"
+    },
+    // ➕ Duplicate line (Ctrl+D)
+    {
+        "key": "ctrl+d",
+        "command": "editor.action.copyLinesDownAction"
+    },
+    // 🗑️ Delete line (Ctrl+Shift+K)
+    {
+        "key": "ctrl+shift+k",
+        "command": "editor.action.deleteLines"
+    },
+    // 🔼🔽 Move line up/down (Alt+Up / Alt+Down)
+    {
+        "key": "alt+up",
+        "command": "editor.action.moveLinesUpAction"
+    },
+    {
+        "key": "alt+down",
+        "command": "editor.action.moveLinesDownAction"
+    },
+    // ============================================================
+    // 🔍 SEARCH + COMMAND PALETTE
+    // ============================================================
+    // 🔎 Find in files
+    {
+        "key": "ctrl+shift*f",
+        "command": "workbench.action.findInFiles"
+    },
+    // 🔄 Replace in files
+    {
+        "key": "ctrl+shift*h",
+        "command": "workbench.action.replaceInFiles"
+    },
+    // 🎛️ Command palette
+    {
+        "key": "ctrl+shift+p",
+        "command": "workbench.action.showCommands"
+    }
+]
