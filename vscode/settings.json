@@ -1,0 +1,106 @@
+{
+    // ============================================================
+    // 🎨 APPEARANCE & UI
+    // ============================================================
+    "workbench.colorTheme": "Catppuccin Mocha", // https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc
+    "workbench.iconTheme": "catppuccin-mocha", // https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc-icons
+    "workbench.tree.indent": 8, // Explorer tree indent spacing
+    "workbench.tree.renderIndentGuides": "none", // Hide indent guides
+    "workbench.editor.enablePreview": true, // Enable preview tabs
+    "window.titleBarStyle": "custom", // Custom title bar
+    "window.zoomLevel": 1.65, // UI zoom level
+    "workbench.colorCustomizations": {}, // Placeholder for custom colors
+    "workbench.statusBar.visible": false, // Hide status bar
+    // Vibrancy extension (UI blur/transparency)
+    "vscode_vibrancy.opacity": 0.1,
+    "vscode_vibrancy.disableFramelessWindow": false,
+    // ============================================================
+    // ✍️ EDITOR BEHAVIOR
+    // ============================================================
+    //"editor.fontFamily": "JetBrainsMono NFM Regular", // Font
+    "editor.fontFamily": "IosevkaTerm NF", // Font
+    "editor.fontLigatures": true, // Enable ligatures
+    "editor.fontSize": 22, // Font size
+    "editor.lineHeight": 1.0, // Line height
+    "editor.cursorStyle": "block", // Cursor style
+    "editor.cursorBlinking": "smooth", // Cursor animation
+    "editor.tabSize": 4, // Tab size
+    "editor.tabFocusMode": false, // Tab key doesn’t move focus
+    "editor.renderLineHighlightOnlyWhenFocus": false, // Always highlight current line
+    // Formatting
+    "editor.defaultFormatter": "JetBrains.resharper-code",
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    // Language-specific overrides
+    "[csharp]": {
+        "editor.defaultFormatter": "JetBrains.resharper-code"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    // Rendering & visuals
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "editor.renderWhitespace": "none",
+    "editor.renderLineHighlight": "none",
+    "editor.mouseWheelZoom": false,
+    "editor.codeLens": false,
+    "editor.stickyScroll.enabled": false,
+    "editor.aiStats.enabled": true,
+    "editor.rulers": [
+        120
+    ], // Column ruler
+    "editor.minimap.enabled": true,
+    "editor.minimap.showSlider": "always",
+    "editor.guides.indentation": false,
+    "editor.overviewRulerBorder": false,
+    "editor.matchBrackets": "never",
+    "editor.occurrencesHighlight": "off",
+    "editor.selectionHighlight": false,
+    "editor.hideCursorInOverviewRuler": true,
+    // Performance & GPU
+    "editor.experimentalGpuAcceleration": "on", // Optional experimental GPU acceleration
+    // ============================================================
+    // 🖥️ TERMINAL CONFIG
+    // ============================================================
+    "terminal.integrated.fontSize": 20,
+    "terminal.integrated.fontFamily": "IosevkaTerm NFM",
+    // "terminal.integrated.fontFamily": "JetBrainsMono NFM Regular",
+    "terminal.integrated.fontWeight": "normal",
+    "terminal.integrated.defaultLocation": "editor",
+    "terminal.integrated.fontLigatures.enabled": true,
+    "terminal.integrated.gpuAcceleration": "on",
+    // ============================================================
+    // 📂 EXPLORER / FILES
+    // ============================================================
+    "explorer.compactFolders": false, // Show full folder hierarchy
+    "files.trimTrailingWhitespace": true, // Auto-trim whitespace
+    "files.insertFinalNewline": true, // Ensure newline at EOF
+    // ============================================================
+    // 🔧 GIT / SOURCE CONTROL
+    // ============================================================
+    "scm.diffDecorations": "none", // Disable inline diff decorations
+    "git.enableSmartCommit": true, // Commit without staging prompt
+    // ============================================================
+    // 🧩 EXTENSIONS & MISC
+    // ============================================================
+    "vsicons.dontShowNewVersionMessage": true, // Suppress icon update message
+    "powermode.enabled": true, // Enable Power Mode (fun effects)
+    "powermode.combo.location": "off", // Disable combo counter
+    "powermode.shake.enabled": false, // Disable shake effect
+    "security.workspace.trust.untrustedFiles": "open", // Open untrusted files by default
+    "resharper.solutionExplorer.trackActiveItem": true, // Track active item in ReSharper
+    "chat.tools.global.autoApprove": true, // Auto-approve Copilot tools
+    "editor.tabCompletion": "on", // Enable tab completion
+    "amazonQ.suppressPrompts": { // Suppress Amazon Q disclaimers
+        "amazonQChatDisclaimer": true
+    },
+    "github.copilot.nextEditSuggestions.enabled": true // Enable Copilot next-edit suggestions
+}
