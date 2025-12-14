@@ -2,8 +2,8 @@
     // ============================================================
     // 🎨 APPEARANCE & UI
     // ============================================================
-    "workbench.colorTheme": "Catppuccin Mocha", // 🌈 Theme
-    "workbench.iconTheme": "catppuccin-mocha", // 🖼️ Icon theme
+    "workbench.colorTheme": "Catppuccin Macchiato", // 🌈 Theme
+    "workbench.iconTheme": "catppuccin-macchiato", // 🖼️ Icon theme
     "workbench.tree.indent": 8, // 📁 Explorer tree indent spacing
     "workbench.tree.renderIndentGuides": "none", // 🚫 Hide indent guides
     "workbench.editor.enablePreview": true, // 👁️ Enable preview tabs
@@ -34,8 +34,27 @@
     "editor.fontFamily": "IosevkaTerm NF", // 🔤 Font (Nerd Font variant)
     //"editor.fontFamily": "JetBrainsMono NFM Regular",        // Alternative font
     "editor.fontLigatures": true, // ➰ Enable ligatures
-    "editor.fontSize": 18, // 🔎 Font size
-    "editor.lineHeight": 1.0, // 📏 Line height
+    "editor.fontSize": 16, // 🔎 Font size
+    "editor.lineHeight": 1.10, // 📏 Line height
+    // 🎨 TextMate rules to remove italics from certain scopes
+    "editor.semanticTokenColorCustomizations": {
+        "enabled": true,
+        "rules": {
+            "*": {
+                "fontStyle": ""
+            } // applies to all semantic tokens
+        }
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "comment",
+                "settings": {
+                    "fontStyle": ""
+                }
+            }
+        ]
+    },
     "editor.cursorStyle": "block", // ▉ Cursor style
     "editor.cursorBlinking": "smooth", // ✨ Cursor animation
     "editor.tabSize": 4, // ↔️ Tab size
@@ -88,7 +107,7 @@
     "editor.glyphMargin": false, // Hide glyph margin icons
     "editor.lightbulb.enabled": "off", // Hide quick‑fix bulb
     // ⚡ Performance & GPU
-    "editor.experimentalGpuAcceleration": "on", // 🚀 Optional GPU acceleration
+    "editor.experimentalGpuAcceleration": "off", // 🚀 Optional GPU acceleration
     // ============================================================
     // 🖥️ TERMINAL CONFIG
     // ============================================================
@@ -124,6 +143,34 @@
     "amazonQ.suppressPrompts": { // 🚫 Suppress Amazon Q disclaimers
         "amazonQChatDisclaimer": true
     },
-    "github.copilot.nextEditSuggestions.enabled": true, // 🤖 Enable Copilot next-edit suggestions
-    "github.copilot.suggestionsMode": "inline" // 🤖 Inline Copilot suggestions
+    "github.copilot.nextEditSuggestions.enabled": true,
+    // 📝 TODO HIGHLIGHT EXTENSION (https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
+    "todohighlight.isEnable": true, // 🤖 Enable Copilot next-edit suggestions
+    "todohighlight.isCaseSensitive": true, // 📝 Enable case-sensitive todo highlightin
+    "todohighlight.keywords": [
+        {
+            "text": "NOTE",
+            "color": "rgb(115, 115, 255)",
+            "backgroundColor": "rgba(100,100,225,0.65)", //transparent background color
+            "border": "1px solid rgb(115, 115, 255)",
+            "borderRadius": "2px", //NOTE: using borderRadius along with `border` or you will see nothing change
+            "overviewRulerColor": "rgba(0,0,0,0.0)", //transparent background color
+        },
+        {
+            "text": "TODO",
+            "color": "rgb(100,255, 100)",
+            "backgroundColor": "rgba(100,225,100,0.65)", //transparent background color
+            "border": "1px solid rgb(100,255, 100)",
+            "borderRadius": "2px", //NOTE: using borderRadius along with `border` or you will see nothing change
+            "overviewRulerColor": "rgba(0,0,0,0.0)", //transparent background color
+        },
+        {
+            "text": "FIXME",
+            "color": "rgb(255, 255, 100)",
+            "backgroundColor": "rgba(225,225,100,0.65)", //transparent background color
+            "border": "1px solid rgb(255, 255, 100)",
+            "borderRadius": "2px", //NOTE: using borderRadius along with `border` or you will see nothing change
+            "overviewRulerColor": "rgba(0,0,0,0.0)", //transparent background color
+        }
+    ],
 }
